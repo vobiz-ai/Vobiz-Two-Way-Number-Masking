@@ -197,5 +197,3 @@ async def answer(From: str = Form(...), To: str = Form(...)) -> Response:
 ## License
 
 [MIT](./LICENSE) © Vobiz
-
-**Maintainer:** Piyush Sahoo · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
