@@ -46,8 +46,8 @@ Matching uses the last 10 digits, so `+`, spaces, a leading `0` or a missing cou
 ### 1. Clone the repo and install
 
 ```bash
-git clone https://github.com/vobiz-ai/Vobiz-Two-Way-Number-Masking.git
-cd Vobiz-Two-Way-Number-Masking
+git clone https://github.com/vobiz-ai/vobiz-xml-two-way-number-masking.git
+cd vobiz-xml-two-way-number-masking
 pip install -r requirements.txt
 ```
 
@@ -190,7 +190,7 @@ async def answer(From: str = Form(...), To: str = Form(...)) -> Response:
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Vobiz-Two-Way-Number-Masking/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-xml-two-way-number-masking/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
